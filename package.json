@@ -1,0 +1,39 @@
+{
+  "name": "@fleeksite/proxy",
+  "version": "0.1.0",
+  "description": "Serve your FleekSite site under your own app's domain: your app keeps its paths, FleekSite renders the rest. No Caddy or nginx in front.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./node": {
+      "types": "./dist/node.d.ts",
+      "import": "./dist/node.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=20.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fleeksite/proxy.git"
+  },
+  "homepage": "https://github.com/fleeksite/proxy#readme",
+  "keywords": ["fleeksite", "reverse-proxy", "marketing-site", "middleware", "express", "hono", "nextjs"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
