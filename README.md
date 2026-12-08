@@ -7,7 +7,7 @@ No Caddy, nginx or CDN rule in front: it is a middleware in your app.
 ## Install
 
 ```bash
-npm install https://github.com/fleeksite/proxy/archive/refs/tags/v0.1.0.tar.gz
+npm install @fleeksite/proxy
 ```
 
 Node 20.3+, Bun, Deno or Cloudflare Workers.

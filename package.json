@@ -1,6 +1,6 @@
 {
   "name": "@fleeksite/proxy",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Serve your FleekSite site under your own app's domain: your app keeps its paths, FleekSite renders the rest. No Caddy or nginx in front.",
   "license": "MIT",
   "type": "module",
